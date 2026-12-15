@@ -7,7 +7,7 @@ import { defineConfig, loadEnv, searchForWorkspaceRoot } from 'vite'
  * Le dossier de la politique de confidentialité, dans une copie du dépôt de l'application.
  *
  * **Elle ne vit pas ici.** Elle vit à côté du code qu'elle décrit, qui la change dans la
- * même pull request que le flux réseau ajouté (D124 du dépôt hexavore). Le site la lit à
+ * même pull request que le flux réseau ajouté (`docs/produit.md` du dépôt hexavore). Le site la lit à
  * chaque construction : la CI extrait ce dossier, une machine de développement désigne sa
  * propre copie par `HEXAVORE_APP_DIR` (voir `.env.example`).
  *

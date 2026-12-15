@@ -6,7 +6,7 @@ La vitrine d'[Hexavore](https://github.com/hexavore-app/hexavore), sa politique 
 
 - **Aucun JavaScript chez le visiteur.** React sert à construire le site, pas à le faire tourner : chaque adresse devient une page HTML complète, et la construction échoue si un fichier `.js` reste dans `dist/`. Un test vérifie chaque page.
 - **Rien qui ne vienne d'ailleurs.** Pas de statistiques, pas de cookie, pas de police chargée chez un tiers. Le site tient la promesse de l'application.
-- **La politique de confidentialité n'est pas écrite ici.** Elle vit dans le dépôt de l'application, à côté du code qu'elle décrit (`confidentialite/fr.md`, `confidentialite/en.md`), et change dans la même pull request que le flux réseau qui l'exige. Le site la lit à chaque construction. Voir D124 dans `docs/11-decisions.md` du dépôt de l'application.
+- **La politique de confidentialité n'est pas écrite ici.** Elle vit dans le dépôt de l'application, à côté du code qu'elle décrit (`confidentialite/fr.md`, `confidentialite/en.md`), et change dans la même pull request que le flux réseau qui l'exige. Le site la lit à chaque construction. Voir « Contraintes fermes » dans `docs/produit.md` du dépôt de l'application.
 
 ## Construire
 
@@ -37,7 +37,7 @@ Sans la politique, la construction s'arrête et dit où elle l'a cherchée.
 
 **Les composants portent la structure, les dictionnaires portent les mots.** Une page ne contient aucune phrase ; ajouter une langue, c'est ajouter un dictionnaire, et le compilateur refuse qu'il en manque une ligne. Ajouter une page, c'est l'ajouter à `routes.ts` et à `registry.tsx` — les deux tables sont exhaustives, et l'oubli de l'une ne compile pas.
 
-Les couleurs, les rayons et la typographie sont ceux du design system de l'application (`docs/08-design-system.md`) : sombre par défaut, clair quand le système le demande, et les six teintes de macro ne servent qu'aux macros.
+Les couleurs, les rayons et la typographie sont ceux du design system de l'application (`docs/interface.md`) : sombre par défaut, clair quand le système le demande, et les six teintes de macro ne servent qu'aux macros.
 
 ## Publier
 
